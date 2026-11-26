@@ -1,0 +1,20 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local/editor files
+*.local
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
